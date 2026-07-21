@@ -1,97 +1,71 @@
-<div align="center">
+<p align="center">
+  <a href="https://github.com/rc-saimukesh">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=8957e5&fontSize=54&height=90&width=538&text=Sai%20Mukesh%20R%20C" alt="Sai Mukesh R C" />
+  </a>
+</p>
 
-# Sai Mukesh
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=900&height=44&lines=Building%20with%20Python%2C%20React%2C%20and%20LLMs%20%E2%80%94%20making%20complex%20things%20click%20fast.;Technical%20Trainer%20%26%20Solutions%20Engineer%20%C2%B7%20Zoho%20Corp%20%C2%B7%20Chennai%2C%20India" alt="Typing headlines" />
+</p>
 
-**Technical Trainer & Solutions Engineer · Zoho Corp · Chennai, India**
+### 🚀 About Me
 
-*Building with Python, React, and LLMs — making complex things click fast.*
+Technology professional transitioning into cloud and DevOps, with a background in full-stack development, workflow automation, and technical training. Hands-on with AWS, Docker, Terraform, and CI/CD pipelines, building self-healing, cost-optimized infrastructure for AI workloads. Skilled in Python and infrastructure-as-code, with a focus on automating deployment, improving reliability, and reducing cloud spend.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rc--saimukesh.github.io-f3a886?style=flat-square&logo=vercel&logoColor=white)](https://rc-saimukesh.github.io/portfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sai--mukesh--rc-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sai-mukesh-rc/)
-[![Email](https://img.shields.io/badge/Email-smnjr2002@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:smnjr2002@gmail.com)
-[![IEEE](https://img.shields.io/badge/IEEE-Published-00629B?style=flat-square&logo=ieee&logoColor=white)](https://rc-saimukesh.github.io/portfolio)
+🔭 &nbsp;I'm currently working on **Self-Healing Deployment System - Production infrastructure that detects failures and recovers with zero manual intervention.**  
+🌱 &nbsp;I'm currently learning **AWS and DevOps**  
+👯 &nbsp;I'm looking to collaborate on **Cloud and DevOps**  
+⚡ &nbsp;Fun fact: **My browser currently has 47 tabs open, at least 12 of which are AWS documentation.**
 
-</div>
+### 🛠️ Tech Stack
 
----
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
 
-## About
+### 🔗 Connect With Me
 
-Solutions Engineer and Technical Trainer at Zoho, building POCs and running developer workshops on the Zoho platform. My work sits at the intersection of AI systems, full-stack engineering, and developer education — I prototype fast, ship clean, and make complex ideas land simply.
+<p align="left">
+  <a href="https://www.linkedin.com/in/sai-mukesh-rc/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://rc-saimukesh.github.io/portfolio/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:rc.saimukesh@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-Published at **IEEE ICSCAN 2024**. Currently studying for **AWS CCP (CLF-C02)** and deep in **Zia Agents** and **Zoho Catalyst**.
+### 📊 GitHub Stats
 
----
+<p align="center">
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=rc-saimukesh&show_icons=true&theme=tokyonight&title_color=8957e5&icon_color=8957e5&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=rc-saimukesh&layout=compact&theme=tokyonight&title_color=8957e5&icon_color=8957e5&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+</p>
 
-## Currently
+### 📈 Contribution Graph
 
-```
-⬡  Building POC solutions & running developer training @ Zoho Corp
-⬡  Studying for AWS Certified Cloud Practitioner (CLF-C02)
-⬡  Exploring Zia Agents and Zoho Catalyst
-```
-
----
-
-## Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Sentinel**](https://rc-saimukesh.github.io/portfolio) | Autonomous AI platform that triages and investigates cybersecurity alerts | LangGraph · RAG · FastAPI · Streamlit |
-| [**Pulse**](https://rc-saimukesh.github.io/portfolio) | CNN estimating cardiac function from pediatric echocardiograms — IEEE published | Python · CNN · Transfer Learning |
-| [**Fishly**](https://github.com/rc-saimukesh/Fishly) | AI automations + full-stack platform for an early-stage startup — 60% less manual work, 100+ customers in week one | React · Flask · AWS EC2 · MongoDB |
-| [**DeepGuard**](https://github.com/rc-saimukesh/deepfake-detection-frontend) | Full-stack deepfake detection with Next.js frontend and Python CV backend | Next.js · Python · Computer Vision |
-| [**SafeStep**](https://github.com/rc-saimukesh/FallDetection-IOT) | IoT fall detection with real-time GPS location alerts | Python · Flask · IoT · Google Maps API |
-| [**Scanteen**](https://github.com/rc-saimukesh/scanteen-ui) | QR-based food ordering app for college canteens | Flutter · Dart |
-
----
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.shion.dev/api?username=rc-saimukesh&theme=dark&hide_border=true&include_all_commits=false&count_private=false)
-
-![Streak](https://streak-stats.demolab.com/?user=rc-saimukesh&theme=dark&hide_border=true)
-
-![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=rc-saimukesh&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-</div>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rc-saimukesh&bg_color=00000000&color=8957e5&line=8957e5&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+</p>
 
 ---
-
-## Credentials
-
-- 🎓 **B.Tech Computer Technology** — Madras Institute of Technology, Anna University · CGPA 8.17
-- 📄 **IEEE ICSCAN 2024** — *LVEF Estimation for Pediatric Patients using CNN*
-- 🏅 **Zoho CRM Certified Administrator**
-- 🏅 **Zoho CRM Certified Developer**
-- 🔐 **Bug Bounty** — Campalin EduTech · Burp Suite, OWASP ZAP, Nmap
-- ☁️ **AWS Cloud Practitioner (CLF-C02)** — In progress
-
----
-
-<div align="center">
-
-*Chennai-based · open to interesting problems — AI, full-stack, Zoho, or something I haven't tried yet.*
-
-[![](https://komarev.com/ghpvc/?username=rc-saimukesh&color=f3a886&style=flat-square)](https://github.com/rc-saimukesh)
-
-</div>
+<p align="center"><i>⭐️ From <a href="https://github.com/rc-saimukesh">rc-saimukesh</a></i></p>
